@@ -12,10 +12,13 @@ void draw(){
   
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
   ellipse(50,50,100,80);
+  ellipse(120,130,200,100);
+  ellipse(144,250,200,250)
   
-
-}
-
+  
+  
+  }
+  
 //🟡Extra FUN Features Ms. Hall Added
 //Proceed with Caution (and Curiosity!)
 
@@ -36,7 +39,7 @@ void mousePressed(){
 //🟡Key Pressed Procedure - Runs When Keyboard Key is Pressed
 void keyPressed(){
   if(key == 'c' || key == 'C'){
-    background(255,255,255,100);
+    background(255,255,255,100);   
   }
 
   if(key == 'r' || key == 'R'){
